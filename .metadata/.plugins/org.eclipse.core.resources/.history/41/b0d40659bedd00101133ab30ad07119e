@@ -1,0 +1,32 @@
+package com.tcs.service;
+
+import com.tcs.dto.StudentRequestDTO;
+import com.tcs.entity.Student;
+
+public class StudentServiceImpl implements StudentService {
+
+	@Override
+	public Student addStudent(StudentRequestDTO dto) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public Student updateStudent(Long id, StudentRequestDTO dto) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void deleteStudent(Long id) {
+		// TODO Auto-generated method stub
+
+	}
+
+	@Override
+	public Student getStudentByUsername(String username) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

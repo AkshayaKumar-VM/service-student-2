@@ -1,0 +1,28 @@
+package com.tcs.dto;
+
+public class StudentRequestDTO {
+	
+	private String name;
+	private int age;
+	private String email;
+	private String phone;
+	private String username;
+	private String password;
+	public StudentRequestDTO() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+	
+	public StudentRequestDTO(String name, int age, String email, String phone, String username, String password) {
+		super();
+		this.name = name;
+		this.age = age;
+		this.email = email;
+		this.phone = phone;
+		this.username = username;
+		this.password = password;
+	}
+	
+	
+
+}
